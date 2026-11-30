@@ -7,6 +7,7 @@
 - **pompeii** — `pompeii-brain.html` · `pompeii.historical.brain`
 - **roanoke** — `roanoke-brain.html` · `roanoke.case.brain`
 - **antikythera** — `antikythera-brain.html` · `antikythera.historical.brain`
+- **dyatlov** — `dyatlov-brain.html` · `dyatlov.case.brain`
 
 ## 👪 The family
 
