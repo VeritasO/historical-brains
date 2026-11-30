@@ -8,6 +8,10 @@
 - **roanoke** — `roanoke-brain.html` · `roanoke.case.brain`
 - **antikythera** — `antikythera-brain.html` · `antikythera.historical.brain`
 - **dyatlov** — `dyatlov-brain.html` · `dyatlov.case.brain`
+- **somerton** — `somerton-brain.html` · `somerton.case.brain`
+- **hinterkaifeck** — `hinterkaifeck-brain.html` · `hinterkaifeck.case.brain`
+- **sodder** — `sodder-brain.html` · `sodder.case.brain`
+- **mary-celeste** — `mary-celeste-brain.html` · `mary-celeste.case.brain`
 
 ## 👪 The family
 
