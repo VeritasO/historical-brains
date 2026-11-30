@@ -12,6 +12,7 @@
 - **hinterkaifeck** — `hinterkaifeck-brain.html` · `hinterkaifeck.case.brain`
 - **sodder** — `sodder-brain.html` · `sodder.case.brain`
 - **mary-celeste** — `mary-celeste-brain.html` · `mary-celeste.case.brain`
+- **alexandria** — `alexandria-brain.html` · `alexandria.historical.brain`
 
 ## 👪 The family
 
