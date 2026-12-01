@@ -13,6 +13,8 @@
 - **sodder** — `sodder-brain.html` · `sodder.case.brain`
 - **mary-celeste** — `mary-celeste-brain.html` · `mary-celeste.case.brain`
 - **alexandria** — `alexandria-brain.html` · `alexandria.historical.brain`
+- **princes-in-the-tower** — `princes-in-the-tower-brain.html` · `princes-in-the-tower.historical.brain`
+- **tutankhamun** — `tutankhamun-brain.html` · `tutankhamun.historical.brain`
 
 ## 👪 The family
 
